@@ -170,5 +170,4 @@ Contributions are welcome! Please ensure:
 ## References
 
 - Original C implementation: https://www.geeksforgeeks.org/c/implementation-of-b-plus-tree-in-c/
-- B+Tree Algorithm: Donald Knuth's "The Art of Computer Programming"
 - B+Tree visualization: https://www.cs.usfca.edu/~galles/visualization/BPlusTree.html
